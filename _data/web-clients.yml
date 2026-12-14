@@ -141,3 +141,12 @@
   authors:
     - name: koteitan
       url: https://github.com/koteitan
+
+- name: lava89
+  url: https://lava89.lkjsxc.com
+  description:
+    ja: タイル型のNostr Webクライアント。Rust/Wasmエンジン、ナプレット、複数アカウント対応。
+    en: Tiled Nostr web client with a Rust/Wasm engine, napplets and multiple accounts.
+  authors:
+    - name: lkjsxc
+      url: https://github.com/lkjsxc
