@@ -72,3 +72,12 @@
   authors:
     - name: yysskk
       url: https://github.com/yysskk
+
+- name: lava89lib
+  url: https://github.com/lkjsxc/lava89lib
+  description:
+    ja: 複数リレーからの検証済みイベントのライブ受信とNIP-07での投稿ができるブラウザ用ライブラリ。Rust/WasmエンジンがWeb Workerで動作。
+    en: Browser library for verified live reads from several relays and NIP-07 posting, with a Rust/Wasm engine in a Web Worker.
+  authors:
+    - name: lkjsxc
+      url: https://github.com/lkjsxc
