@@ -412,3 +412,12 @@
     - name: mattn
       url: https://github.com/mattn
 
+
+- name: 日本新聞
+  url: https://njump.me/npub1yn2danhmwly9rx6efdnayrs506ekhrjm86ch02w7s54j6lxrjkxq0wjwv6
+  description:
+    ja: '松戸市と全国のニュースを伝えるオンライン新聞「日本新聞」（https://nippon-np.jp/）の公式アカウント。記事公開時に自動投稿します。NIP-05: _@nippon-np.jp'
+    en: 'Official account of Nippon Shimbun (https://nippon-np.jp/), an online newspaper covering Matsudo City and national news in Japan. Posts automatically when articles are published. NIP-05: _@nippon-np.jp'
+  authors:
+    - name: 日本新聞
+      url: https://nippon-np.jp/
