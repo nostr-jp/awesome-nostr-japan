@@ -135,3 +135,11 @@
   authors:
     - name: mattn
       url: https://github.com/mattn
+
+- url: wss://search.ocknamo.com
+  description:
+    ja: kind 1 (通常投稿) 専用のNIP-50全文検索リレー (読み取り専用)。[nomi](https://github.com/ocknamo/nomi) で動作
+    en: Read-only NIP-50 full-text search relay for kind 1 notes, powered by [nomi](https://github.com/ocknamo/nomi)
+  authors:
+    - name: ocknamo
+      url: https://github.com/ocknamo
