@@ -28,6 +28,12 @@
     en: Desktop Clients (Windows)
   entry_template: entry.md
 
+- entries: relay-implementations
+  title:
+    ja: リレー実装
+    en: Relay Implementations
+  entry_template: entry.md
+
 - entries: tools
   title:
     ja: 便利ツール
