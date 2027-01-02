@@ -15,6 +15,15 @@
     - name: darashi
       url: https://github.com/darashi
 
+- name: nomi
+  url: https://github.com/ocknamo/nomi
+  description:
+    ja: Umbrel HomeやDockerで動かす、kind 1専用のNIP-50全文検索リレー。Quickwitを使用
+    en: A self-hosted NIP-50 full-text search relay for kind 1 notes, powered by Quickwit. Runs on Umbrel or Docker.
+  authors:
+    - name: ocknamo
+      url: https://github.com/ocknamo
+
 - name: cagliostr
   url: https://github.com/mattn/cagliostr
   description:
